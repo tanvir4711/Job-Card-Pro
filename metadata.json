@@ -1,0 +1,8 @@
+{
+  "name": "Job Card PDF Filter \u0026 Extractor",
+  "description": "Upload large multi-page PDFs containing thousands of employee job cards, filter by single or pasted bulk employee codes, preview cards, and export target job cards as PDF or Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
